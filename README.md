@@ -1,12 +1,28 @@
-<p align="center"><img src="docs/play/graphics/icon-512.png" width="128" alt="Perixd icon"></p>
+<div align="center">
+
+<img src="docs/play/graphics/icon-512.png" width="128" alt="Perixd icon">
 
 # Perixd
 
-[![Release](https://img.shields.io/github/v/release/AallynReed/Perixd)](https://github.com/AallynReed/Perixd/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/AallynReed/Perixd/total)](https://github.com/AallynReed/Perixd/releases)
-[![License](https://img.shields.io/github/license/AallynReed/Perixd)](LICENSE)
-[![Discord](https://img.shields.io/badge/Discord-Foxhearth-5865F2?logo=discord&logoColor=white)](https://foxhearth.com/discord)
-[![foxhearth.com](https://img.shields.io/badge/foxhearth.com-project_page-e8702a)](https://foxhearth.com/projects/perixd)
+<!-- Project status -->
+[![GitHub Release](https://img.shields.io/github/v/release/AallynReed/Perixd?style=for-the-badge&color=blue&cacheSeconds=21600)](https://github.com/AallynReed/Perixd/releases/latest)
+![GitHub Repo stars](https://img.shields.io/github/stars/AallynReed/Perixd?style=for-the-badge&color=gold&cacheSeconds=21600)
+[![GitHub Downloads](https://img.shields.io/github/downloads/AallynReed/Perixd/total?style=for-the-badge&cacheSeconds=21600)](https://github.com/AallynReed/Perixd/releases)
+![GitHub last commit](https://img.shields.io/github/last-commit/AallynReed/Perixd?style=for-the-badge&color=green&cacheSeconds=21600)
+![GitHub issues](https://img.shields.io/github/issues/AallynReed/Perixd?style=for-the-badge&cacheSeconds=21600)
+
+<!-- Platforms -->
+![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
+
+<!-- Tech stack -->
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+
+<!-- Project meta -->
+![License](https://img.shields.io/badge/License-AGPL--3.0-8A2BE2?style=for-the-badge)
+[![Discord](https://img.shields.io/badge/Discord-Foxhearth-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://foxhearth.com/discord)
+[![foxhearth.com](https://img.shields.io/badge/foxhearth.com-project_page-E8702A?style=for-the-badge)](https://foxhearth.com/projects/perixd)
+
+</div>
 
 A private period, symptom and contraception tracker for Android.
 
