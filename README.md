@@ -1,4 +1,12 @@
+<p align="center"><img src="docs/play/graphics/icon-512.png" width="128" alt="Perixd icon"></p>
+
 # Perixd
+
+[![Release](https://img.shields.io/github/v/release/AallynReed/Perixd)](https://github.com/AallynReed/Perixd/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/AallynReed/Perixd/total)](https://github.com/AallynReed/Perixd/releases)
+[![License](https://img.shields.io/github/license/AallynReed/Perixd)](LICENSE)
+[![Discord](https://img.shields.io/badge/Discord-Foxhearth-5865F2?logo=discord&logoColor=white)](https://foxhearth.com/discord)
+[![foxhearth.com](https://img.shields.io/badge/foxhearth.com-project_page-e8702a)](https://foxhearth.com/projects/perixd)
 
 A private period, symptom and contraception tracker for Android.
 
