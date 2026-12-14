@@ -1,4 +1,4 @@
-FROM rust:1.97-bookworm AS build
+FROM rust:1.97-trixie AS build
 WORKDIR /src
 COPY Cargo.toml Cargo.lock ./
 COPY migrations migrations
@@ -6,8 +6,10 @@ COPY pages pages
 COPY src src
 RUN cargo build --release --locked
 
-FROM debian:bookworm-slim
+FROM debian:trixie-slim
+ARG APT_DATE=0
 RUN apt-get update \
+    && apt-get -y upgrade \
     && apt-get install -y --no-install-recommends ca-certificates \
     && rm -rf /var/lib/apt/lists/* \
     && useradd --system --uid 10001 --home-dir /data perixd
